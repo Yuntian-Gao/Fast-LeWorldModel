@@ -2,7 +2,7 @@
 
 Official implementation of the paper: **Fast-LeWorldModel**
 
-[![Project Page](https://img.shields.io/badge/Project-Page-blue?logo=googlechrome&logoColor=white)](https://yuntian-gao.github.io/Fast_LeWorldModel/)
+[![Project Page](https://img.shields.io/badge/Project-Page-blue?logo=googlechrome&logoColor=white)](https://fast-lewm.github.io/)
 [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white)](https://github.com/Yuntian-Gao/Fast-LeWorldModel)
 
 
