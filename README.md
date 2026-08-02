@@ -1,11 +1,28 @@
-# Fast-LeWorldModel
+<h1 align="center">Fast-LeWorldModel</h1>
+
+<p align="center">
+  <a href="https://yuntian-gao.github.io/"><strong>Yuntian Gao</strong></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://xuxy09.github.io/"><strong>Xiangyu Xu</strong></a><sup>*</sup>
+  <br>
+  <sub><sup>*</sup> Corresponding Author</sub>
+</p>
+
+
+
+<p align="center">
+  <a href="https://fast-lewm.github.io/">
+    <img src="https://img.shields.io/badge/Project-Page-blue?logo=googlechrome&logoColor=white" alt="Project Page">
+  </a>
+  <a href="https://github.com/Yuntian-Gao/Fast-LeWorldModel">
+    <img src="https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white" alt="Code">
+  </a>
+  <a href="https://arxiv.org/abs/2606.26217">
+    <img src="https://img.shields.io/badge/Paper-arXiv-red" alt="Paper">
+  </a>
+</p>
 
 Official implementation of **Fast-LeWorldModel**.
-
-[![Project Page](https://img.shields.io/badge/Project-Page-blue?logo=googlechrome&logoColor=white)](https://fast-lewm.github.io/)
-[![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white)](https://github.com/Yuntian-Gao/Fast-LeWorldModel)
-[![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/2606.26217)
-
 ## Installation
 
 ```bash
