@@ -1,4 +1,4 @@
-<h1 align="center">Fast-LeWorldModel</h1>
+<h1 align="center">Fast LeWorldModel</h1>
 
 <p align="center">
   <a href="https://yuntian-gao.github.io/"><strong>Yuntian Gao</strong></a>
