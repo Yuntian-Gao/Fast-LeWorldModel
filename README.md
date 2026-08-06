@@ -105,3 +105,16 @@ Available evaluation configs are `pusht`, `tworoom`, `reacher`, and `cube`.
 This codebase is built on the official
 [LeWorldModel](https://github.com/lucas-maes/le-wm) implementation. We thank
 the authors of LeWM for releasing their codebase.
+
+## Citation
+
+If you find this work useful, please consider citing:
+
+```bibtex
+@article{gao2026fast,
+  title={Fast LeWorldModel},
+  author={Gao, Yuntian and Xu, Xiangyu},
+  journal={arXiv preprint arXiv:2606.26217},
+  year={2026}
+}
+```
