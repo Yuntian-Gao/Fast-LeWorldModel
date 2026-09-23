@@ -16,7 +16,7 @@ from omegaconf import DictConfig, ListConfig, OmegaConf
 from sklearn import preprocessing
 from torchvision.transforms import v2 as transforms
 import stable_worldmodel as swm
-
+from hydra.core.hydra_config import HydraConfig
 
 def _install_fast_buffered_action_path(policy_obj):
     """Skip image preprocessing on MPC steps that only consume buffered actions."""
@@ -329,12 +329,8 @@ def run(cfg: DictConfig):
     else:
         policy_obj = swm.policy.RandomPolicy()
 
-    results_path = (
-        Path(policy_cache_dir or swm.data.utils.get_cache_dir(), policy_name).parent
-        if policy_name != "random"
-        else Path(__file__).parent
-    )
-
+    results_path = Path(HydraConfig.get().runtime.output_dir)
+    results_path.mkdir(parents=True, exist_ok=True)
     # sample the episodes and the starting indices
     episode_len = get_episodes_length(dataset, ep_indices)
     max_start_idx = episode_len - cfg.eval.goal_offset_steps - 1
