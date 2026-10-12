@@ -25,6 +25,19 @@
 Official implementation of **Fast-LeWorldModel**.
 ## Installation
 
+### MuJoCo Version
+
+**Please use `mujoco<3.12` (we recommend `mujoco==3.6.0`).**
+
+All results in our paper are obtained with MuJoCo 3.6.0, using the training
+data released by LeWM. We have verified that results are unchanged under
+MuJoCo 3.11.0. However, evaluating under MuJoCo 3.12.0 leads to a substantial
+performance drop, likely because of simulator changes introduced in that
+release relative to the environment the LeWM data was generated in. The
+upstream `stable-worldmodel` package also restricts `mujoco<3.12`
+(see [upstream commit](https://github.com/galilai-group/stable-worldmodel/commit/15a8bb498ceda5c02100663c5b552b40c0e978ae)).
+
+### Setup
 ```bash
 git clone https://github.com/Yuntian-Gao/Fast-LeWorldModel.git
 cd Fast-LeWorldModel
